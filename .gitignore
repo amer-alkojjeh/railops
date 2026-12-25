@@ -1,0 +1,34 @@
+# Build and generated files
+**/build/
+**/bin/
+**/obj/
+**/target/
+**/node_modules/
+**/offline-feed/
+*.log
+
+# Local configuration and secrets
+.vscode/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Generated smoke-test output
+/toolchain-cap-smoke/books.json
+/toolchain-cap-smoke/metadata.xml
+
+# Local development-environment experiments (not part of the public prototype)
+/Containerfile.*
+/integration-smoke/
+/toolchain-smoke/
+/toolchain-dotnet-smoke/
+/toolchain-cap-smoke/
+
+# Superseded static mockups; published prototypes use captured screenshots
+/docs/assets/equipment-studio.svg
+/docs/assets/maintenance-management.svg
+/docs/assets/procurement.svg
