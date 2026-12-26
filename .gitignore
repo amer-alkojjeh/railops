@@ -32,3 +32,8 @@
 /docs/assets/equipment-studio.svg
 /docs/assets/maintenance-management.svg
 /docs/assets/procurement.svg
+
+# Versioned application development environments
+!/Containerfile.cpp
+!/Containerfile.dotnet
+**/.nuget/
